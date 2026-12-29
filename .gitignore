@@ -1,0 +1,16 @@
+# Build outputs & verification artifacts
+build/
+*.o
+*.dSYM/
+*.f32
+
+# Model weights & local benchmark files
+*.gguf
+*.bin
+*.safetensors
+
+# macOS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
